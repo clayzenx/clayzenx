@@ -26,7 +26,7 @@
 
 <h3 align="center">Contribution Activity</h3>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=clayzenx&theme=tokyo-night&hide_border=true" />
+![Activity Graph](https://gitshine.com/graph?username=YOUR_USERNAME&theme=tokyo-night)
 
 ---
 
