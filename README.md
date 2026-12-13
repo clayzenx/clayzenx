@@ -14,25 +14,25 @@
 <h3 align="center">GitHub Statistics</h3>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=clayzenx&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=clayzenx&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=clayzenx&show_icons=true&theme=nord&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=clayzenx&layout=compact&theme=nord&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=clayzenx&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=clayzenx&theme=gruvbox&hide_border=true" />
 </p>
 
 ---
 
 <h3 align="center">Contribution Activity</h3>
 
-![Activity Graph](https://gitshine.com/graph?username=YOUR_USERNAME&theme=tokyo-night)
+![Activity Graph](https://gitshine.com/graph?username=clayzenx&theme=onedark)
 
 ---
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=clayzenx&theme=tokyonight&row=1&column=6" />
-</p>
+
+[![Trophies](https://gitshine.com/trophy?username=clayzenx&theme=onedark&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
 
 
 <!--
