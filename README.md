@@ -25,15 +25,14 @@
 ---
 
 <h3 align="center">Contribution Activity</h3>
-<p align="center">
+
 ![Activity Graph](https://gitshine.com/graph?username=clayzenx&theme=nord)
-</p>
+
 
 ---
 
-<p align="center">
+
 [![Trophies](https://gitshine.com/trophy?username=clayzenx&theme=nord&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-</p>
 
 
 
