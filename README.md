@@ -19,19 +19,21 @@
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=clayzenx&theme=gruvbox&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=clayzenx&theme=nord&hide_border=true" />
 </p>
 
 ---
 
 <h3 align="center">Contribution Activity</h3>
-
-![Activity Graph](https://gitshine.com/graph?username=clayzenx&theme=onedark)
+<p align="center">
+![Activity Graph](https://gitshine.com/graph?username=clayzenx&theme=nord)
+</p>
 
 ---
 
-
-[![Trophies](https://gitshine.com/trophy?username=clayzenx&theme=onedark&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+<p align="center">
+[![Trophies](https://gitshine.com/trophy?username=clayzenx&theme=nord&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+</p>
 
 
 
